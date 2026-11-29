@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.1 (pre-release)
+
+- Woks are in the Cooking tab, with the pots and frying pans.
+- Works in the same online game as 0.7.x and 0.8.0.
+
 ## 0.8.0 (pre-release)
 
 - **Sell desk-only upgrades:** a new host setting, off by default, that adds the Teleporter, Buffet - Heated and Buffet - Platter to the shop. In the base game they never come in a letter; they're only research desk upgrades of the Dumbwaiter and the Buffet. They're sold once upgrades are unlocked, at the game's own prices (1250, 120 and 120 before discounts).

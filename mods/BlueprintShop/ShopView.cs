@@ -1368,6 +1368,11 @@ namespace BlueprintShop
             {
                 return Category.Misc;
             }
+            if (entry.ID == ShopAdditions.Woks)
+            {
+                // No shopping tags of its own; sits with the pots and frying pans.
+                return Category.Cooking;
+            }
             int root = RootOf(entry.ID);
             if (root != entry.ID && GameData.Main.TryGet(root, out Appliance baseAppliance))
             {
